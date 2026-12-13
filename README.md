@@ -1,4 +1,4 @@
-# Simple VPN
+#   vpn256
 
 An Android VPN client plus a one-script server, built on WireGuard. No custom cryptography.
 
